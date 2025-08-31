@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_10" directorySegmentName="seg_0" id="42C3BCA3-24A4-F656-DDA9-97D935918025">
+<createdBy>56966</createdBy>
+<createdTime>2025-08-27 03:06:33 UTC</createdTime>
+<ownerDesignName>Actividad Sumativa Exp1</ownerDesignName>
+<engineerTo>
+<item key="F54019BF-9941-D6CB-56EF-23CC0A532003" value="true"/>
+</engineerTo>
+<sourcePk>432BC3F5-FE46-27A5-D7BD-CDC7355FF8F2</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>6DB7CF8F-6457-28A2-8864-EA946FA331FA</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>90A51F3C-666C-5C3E-F49C-7E04B87F5F0E</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

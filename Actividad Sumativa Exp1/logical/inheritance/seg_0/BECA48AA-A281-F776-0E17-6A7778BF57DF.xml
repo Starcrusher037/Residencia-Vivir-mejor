@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.InheritanceRelation" name="Hierarchy_1" directorySegmentName="seg_0" id="BECA48AA-A281-F776-0E17-6A7778BF57DF">
+<createdBy>56966</createdBy>
+<createdTime>2025-08-27 01:33:28 UTC</createdTime>
+<ownerDesignName>Actividad Sumativa Exp1</ownerDesignName>
+<engineerTo>
+<item key="F54019BF-9941-D6CB-56EF-23CC0A532003" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<nameOnSource>Super Type</nameOnSource>
+<nameOnTarget>Sub Type</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceEntity>3F0EA1F6-FFAE-1EA1-FF36-E76071657E77</sourceEntity>
+<targetEntity>D9BAFF74-BD95-1242-2B4F-1060F1FD3919</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

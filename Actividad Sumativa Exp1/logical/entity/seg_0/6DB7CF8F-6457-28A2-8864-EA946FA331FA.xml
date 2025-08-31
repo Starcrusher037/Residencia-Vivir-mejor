@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6DB7CF8F-6457-28A2-8864-EA946FA331FA" name="CONTRATO">
+<createdBy>56966</createdBy>
+<createdTime>2025-08-27 01:44:39 UTC</createdTime>
+<ownerDesignName>Actividad Sumativa Exp1</ownerDesignName>
+<engineerTo>
+<item key="F54019BF-9941-D6CB-56EF-23CC0A532003" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="estado" id="F68F9AB4-B0E3-1E00-C0C2-481E63F6A729">
+<createdBy>56966</createdBy>
+<createdTime>2025-08-27 02:12:35 UTC</createdTime>
+<ownerDesignName>Actividad Sumativa Exp1</ownerDesignName>
+<engineerTo>
+<item key="F54019BF-9941-D6CB-56EF-23CC0A532003" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero_contrato" id="4544413A-C8F1-BB1D-AF33-2BA9AB3C27C5">
+<createdBy>56966</createdBy>
+<createdTime>2025-08-27 18:58:18 UTC</createdTime>
+<ownerDesignName>Actividad Sumativa Exp1</ownerDesignName>
+<engineerTo>
+<item key="F54019BF-9941-D6CB-56EF-23CC0A532003" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="432BC3F5-FE46-27A5-D7BD-CDC7355FF8F2" name="CONTRATO PK">
+<createdBy>56966</createdBy>
+<createdTime>2025-08-27 18:58:35 UTC</createdTime>
+<ownerDesignName>Actividad Sumativa Exp1</ownerDesignName>
+<engineerTo>
+<item key="F54019BF-9941-D6CB-56EF-23CC0A532003" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>4544413A-C8F1-BB1D-AF33-2BA9AB3C27C5</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

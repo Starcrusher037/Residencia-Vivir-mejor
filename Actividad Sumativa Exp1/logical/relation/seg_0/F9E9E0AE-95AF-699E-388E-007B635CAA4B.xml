@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="supervisa" directorySegmentName="seg_0" id="F9E9E0AE-95AF-699E-388E-007B635CAA4B">
+<createdBy>56966</createdBy>
+<createdTime>2025-08-28 20:10:25 UTC</createdTime>
+<ownerDesignName>Actividad Sumativa Exp1</ownerDesignName>
+<engineerTo>
+<item key="F54019BF-9941-D6CB-56EF-23CC0A532003" value="true"/>
+</engineerTo>
+<targetPk>0A04BB57-0A2F-A1DF-0F46-0B7333B100AC</targetPk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>45E2B17B-2AC2-CF2C-7F80-22E3A3B50428</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>45E2B17B-2AC2-CF2C-7F80-22E3A3B50428</targetEntity>
+<transferable>true</transferable>
+</Relation>

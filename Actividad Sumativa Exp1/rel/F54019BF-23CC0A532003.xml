@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="F54019BF-9941-D6CB-56EF-23CC0A532003" mainViewID="FBE92C31-E0B2-1A6A-BA63-4C6FEF8F0507">
+<createdBy>56966</createdBy>
+<createdTime>2025-08-27 01:17:08 UTC</createdTime>
+<ownerDesignName>Actividad Sumativa Exp1</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>32076570-2523-435C-2E92-BF29817DFF70</selectedRDBMSSite>
+</relationalModel>

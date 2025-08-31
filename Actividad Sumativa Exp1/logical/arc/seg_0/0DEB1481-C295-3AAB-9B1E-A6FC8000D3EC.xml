@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="0DEB1481-C295-3AAB-9B1E-A6FC8000D3EC" name="Arc_3">
+<createdBy>56966</createdBy>
+<createdTime>2025-08-28 20:03:01 UTC</createdTime>
+<ownerDesignName>Actividad Sumativa Exp1</ownerDesignName>
+<engineerTo>
+<item key="F54019BF-9941-D6CB-56EF-23CC0A532003" value="true"/>
+</engineerTo>
+<entity>45DE40C8-42C0-7BC2-176C-F394DD5E674C</entity>
+<relations>
+<relationID>D639D72F-5F54-6437-F7DA-C20C25DFF63F</relationID>
+<relationID>5802A53A-1C8D-BE7A-D66B-0473EA92BC08</relationID>
+</relations>
+</Arc>

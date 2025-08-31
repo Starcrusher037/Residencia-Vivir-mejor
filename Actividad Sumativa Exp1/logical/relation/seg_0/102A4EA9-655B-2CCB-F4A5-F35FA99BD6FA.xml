@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="huesped" directorySegmentName="seg_0" id="102A4EA9-655B-2CCB-F4A5-F35FA99BD6FA">
+<createdBy>56966</createdBy>
+<createdTime>2025-08-27 01:55:20 UTC</createdTime>
+<ownerDesignName>Actividad Sumativa Exp1</ownerDesignName>
+<engineerTo>
+<item key="F54019BF-9941-D6CB-56EF-23CC0A532003" value="true"/>
+</engineerTo>
+<targetPk>28F9A176-241C-FF1C-FBF0-735B32956EC8</targetPk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>CB9A6FA0-AD4D-9FD1-EE42-5B40940F4DC5</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>45DE40C8-42C0-7BC2-176C-F394DD5E674C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
